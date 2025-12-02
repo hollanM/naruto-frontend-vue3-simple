@@ -7,7 +7,7 @@ dns.setDefaultResultOrder("verbatim");
 
 export default () => {
   const baseURL =
-    process.env.APP_ENV === "development" ? "/" : "/tutorial-frontend-vue3-simple/";
+    process.env.APP_ENV === "development" ? "/" : "/naruto-frontend-vue3-simple/";
 
   return defineConfig({
     plugins: [vue(), vuetify({ autoImport: true })],

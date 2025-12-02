@@ -2,9 +2,9 @@ import axios from "axios";
 
 var baseurl = "";
 if (import.meta.env.DEV) {
-  baseurl = "http://localhost/tutorial-simple";
+  baseurl = "http://localhost/naruto-simple";
 } else {
-  baseurl = "/tutorial-simple";
+  baseurl = "/naruto-simple";
 }
 
 const apiClient = axios.create({
